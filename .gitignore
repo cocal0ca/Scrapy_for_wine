@@ -1,0 +1,22 @@
+# Environments
+venv/
+env/
+.env
+
+# Virtualenv
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scrapy data output
+*.json
+*.csv
+*.xml
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
